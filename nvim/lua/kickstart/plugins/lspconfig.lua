@@ -140,7 +140,8 @@ return {
       terraformls = {},
       bashls = {},
       docker_language_server = {},
-      gopls = {},
+      -- gopls = {},
+      yamlls = {},
       texlab = {},
 
       -- Special Lua Config, as recommended by neovim help docs
