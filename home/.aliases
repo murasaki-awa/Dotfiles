@@ -149,5 +149,16 @@ alias k='kubectl'
 alias ap="ansible-playbook"
 
 # =================================
+# TERRAFORM
+# =================================
+
+alias tfv="terraform validate"
+alias tfpo="terraform plan -out"
+alias tfpp="terraform plan -out plan"
+alias tfa="terraform apply"
+alias tfap="terraform apply plan"
+alias tfd="terraform plan -destroy -out=destroy.plan && terraform apply destroy.plan"
+
+# =================================
 # EOF
 # =================================
