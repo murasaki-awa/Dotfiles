@@ -3,6 +3,7 @@
 # =================================
 
 alias n="nvim"
+alias la="ls -aho --color=auto"
 # alias ls="ls -aho --color=auto"
 # alias cat="bat"
 
