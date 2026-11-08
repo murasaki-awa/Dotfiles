@@ -2,7 +2,6 @@
 #    PRE-INSTALLATION  
 #  ------------------------------------------------------------------------
 
-
 - name: Pre-installation tasks.
   block:
     - name: Get info on Kitty executable.
@@ -18,25 +17,24 @@
             argv:
               - "{{ kitty_install_path }}/bin/kitty"
               - -v
-          register: installed_kitty_info
+          register: kitty_info
           changed_when: false
 
-        - name: Extract kitty version from installed_kitty_info.
+        - name: Extract kitty version from kitty_info.
           ansible.builtin.set_fact:
-            installed_kitty_version: "{{ installed_kitty_info.stdout.split(' ')[1] }}"
-
+            kitty_version: "{{ kitty_info.stdout.split(' ')[1] }}"
 
     - name: Determine if Kitty needs to be installed.
       ansible.builtin.set_fact:
         kitty_needs_installation: >-
           {{
             not kitty_binary.stat.exists
-            or installed_kitty_version | default('') != kitty_version
+            or kitty_version | default('') != kitty_version
           }}
 
-#    ------------------------------------------------------------------------
-#      INSTALLATION  
-#    ------------------------------------------------------------------------
+#  ------------------------------------------------------------------------
+#    INSTALLATION  
+#  ------------------------------------------------------------------------
 
 - name: Install Kitty
   when: kitty_needs_installation
@@ -45,6 +43,9 @@
       ansible.builtin.file:
         path: "{{ item }}"
         state: directory
+        mode: "0755"
+        group: "1000"
+        owner: "1000"
       loop: "{{ dirs }}"
 
     - name: Download and unarchive Kitty
@@ -59,25 +60,28 @@
         dest: "{{ kitty_symlink_path }}/{{ item.dest }}"
         state: link
       loop:
-        - { src: 'kitty', dest: 'kitty'}
-        - { src: 'kitten', dest: 'kitten'}
+        - { src: "kitty", dest: "kitty" }
+        - { src: "kitten", dest: "kitten" }
 
     - name: Configure Kitty desktop entry
       block:
-      - name: Copy kitty.desktop to ~/.local/share/applications
-        ansible.builtin.copy:
-          src: "{{ kitty_install_path }}/share/applications/kitty.desktop"
-          dest: "{{ local_app_path }}/kitty.desktop"
-          remote_src: true
+        - name: Copy kitty.desktop to ~/.local/share/applications
+          ansible.builtin.copy:
+            src: "{{ kitty_install_path }}/share/applications/kitty.desktop"
+            dest: "{{ local_app_path }}/kitty.desktop"
+            remote_src: true
+            mode: "0644"
+            group: "1000"
+            owner: "1000"
 
-      - name: Update kitty.desktop icon path
-        ansible.builtin.replace:
-          path: "{{ local_app_path }}/kitty.desktop"
-          regexp: "^Icon=kitty$"
-          replace: "Icon={{ kitty_install_path }}/share/icons/hicolor/256x256/apps/kitty.png"
+        - name: Update kitty.desktop icon path
+          ansible.builtin.replace:
+            path: "{{ local_app_path }}/kitty.desktop"
+            regexp: "^Icon=kitty$"
+            replace: "Icon={{ kitty_install_path }}/share/icons/hicolor/256x256/apps/kitty.png"
 
-      - name: Update kitty.desktop exec path
-        ansible.builtin.replace:
-          path: "{{ local_app_path }}/kitty.desktop"
-          regexp: "^Exec=kitty$"
-          replace: "Exec={{ kitty_install_path }}/bin/kitty"
+        - name: Update kitty.desktop exec path
+          ansible.builtin.replace:
+            path: "{{ local_app_path }}/kitty.desktop"
+            regexp: "^Exec=kitty$"
+            replace: "Exec={{ kitty_install_path }}/bin/kitty"

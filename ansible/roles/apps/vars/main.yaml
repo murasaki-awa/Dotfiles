@@ -1,0 +1,40 @@
+---
+apps_dnf:
+  dev:
+    - age # encryption tool
+    - jq # json query tool
+    - just # makefile alternative - mainly for cli commands
+    - neovim
+    - pip
+    - virt-manager # gui for VM
+    - yq # yaml query tool
+  utility:
+    - tldr # `man` alternative that gives a tldr for a tool
+    - sshfs # mounting files via ssh
+    - restic # backup tool
+  cli:
+    - zsh
+    - zsh-autosuggestions
+    - zsh-syntax-highlighting
+    - zoxide
+  entertainment:
+    - qbittorrent
+    - steam
+    - vlc
+  graphics:
+    - inkscape
+
+apps_flatpak:
+  utility:
+    - com.vixalien.sticky
+  study_tools:
+    - net.ankiweb.Anki
+    - md.obsidian.Obsidian
+    - dev.zed.Zed
+  communication:
+    - dev.vencord.Vesktop
+
+apps_pip:
+  dev:
+    - stackport # frontend for ministack
+...

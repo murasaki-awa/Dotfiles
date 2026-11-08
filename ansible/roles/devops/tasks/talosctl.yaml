@@ -1,0 +1,21 @@
+---
+- name: Download installation script for talosctl
+  ansible.builtin.get_url:
+    url: https://talos.dev/install
+    dest: /tmp/talosctl-install
+    mode: "0755"
+    owner: 1000
+    group: 1000
+
+- name: Install talosctl
+  changed_when: false
+  ansible.builtin.command:
+    argv:
+      - sh
+      - /tmp/talosctl-install
+
+- name: Delete talosctl installation script
+  ansible.builtin.file:
+    path: /tmp/talosctl-install
+    state: absent
+...

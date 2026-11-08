@@ -1,0 +1,10 @@
+---
+- name: Install Apps via DNF
+  when: ansible_facts['distribution'] == "Fedora"
+  become: true
+  ansible.builtin.dnf:
+    name:
+      - clang
+      - cmake
+    state: present
+...

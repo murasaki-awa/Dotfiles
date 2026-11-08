@@ -5,23 +5,16 @@
       when: ansible_facts['distribution'] == "Fedora"
       become: true
       ansible.builtin.dnf:
-        name:
-          - anki
-          - neovim
-          - steam
-          - virt-manager
-          - vlc
-          - zsh
-          - zsh-autosuggestions
-          - zsh-syntax-highlighting
-          - zoxide
+        name: "{{ apps_dnf.values() | flatten }}"
         state: present
 
     - name: Install Apps via Flatpak
       community.general.flatpak:
-        name:
-          - dev.zed.Zed
-          - com.vixalien.sticky
+        name: "{{ apps_flatpak.values() | flatten }}"
         state: present
         method: user
+
+    - name: Install Apps via pip
+      ansible.builtin.pip:
+        name: "{{ apps_pip.values() | flatten }}"
 ...

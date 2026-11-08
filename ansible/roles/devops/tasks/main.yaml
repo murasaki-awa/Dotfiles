@@ -1,0 +1,24 @@
+---
+- name: Install Devops tool for Fedora
+  when: ansible_facts['distribution'] == "Fedora"
+  block:
+    - name: Install Kube Control
+      ansible.builtin.import_tasks:
+        file: kubectl.yaml
+
+    - name: Install Talos Control
+      ansible.builtin.import_tasks:
+        file: talosctl.yaml
+
+    - name: Install Hashicorp Tools
+      ansible.builtin.import_tasks:
+        file: hashicorp.yaml
+
+    - name: Install Docker
+      ansible.builtin.import_tasks:
+        file: docker.yaml
+
+    - name: Install Other Tools
+      ansible.builtin.import_tasks:
+        file: others.yaml
+...

@@ -1,0 +1,16 @@
+---
+- name: Install Apps via DNF
+  when: ansible_facts['distribution'] == "Fedora"
+  become: true
+  ansible.builtin.dnf:
+    name:
+      - helm
+    state: present
+
+- name: Install Apps via Flatpak
+  community.general.flatpak:
+    name:
+      - io.kinvolk.Headlamp
+    state: present
+    method: user
+...
