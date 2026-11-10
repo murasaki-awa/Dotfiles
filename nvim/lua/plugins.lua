@@ -7,7 +7,6 @@ require('lazy').setup({
   -- require 'kickstart.plugins.catppuccin',
   require 'kickstart.plugins.conform',
   -- require 'kickstart.plugins.debug'
-  require 'kickstart.plugins.everforest',
   require 'kickstart.plugins.filetype',
   require 'kickstart.plugins.gitsigns',
   require 'kickstart.plugins.hardtime',
@@ -22,7 +21,7 @@ require('lazy').setup({
   require 'kickstart.plugins.telescope',
   -- require 'kickstart.plugins.tiny-code-action',
   require 'kickstart.plugins.todo-comments',
-  require 'kickstart.plugins.tokyo-night',
+  -- require 'kickstart.plugins.tokyo-night',
   require 'kickstart.plugins.tree-sitter',
   require 'kickstart.plugins.vim-tmux-navigator',
   require 'kickstart.plugins.vimtex',

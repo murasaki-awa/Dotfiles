@@ -47,7 +47,6 @@ return {
       scss = { 'prettier' },
       typescript = { 'prettier' },
       yaml = { 'prettier' },
-      cpp = { 'clang_format' },
 
       sh = { 'shfmt' },
 

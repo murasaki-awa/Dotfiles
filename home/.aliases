@@ -2,23 +2,17 @@
 # Quality of Life
 # =================================
 
-alias '..'="cd .."
-alias '.2'="cd ../.."
-alias '.3'="cd ../../.."
-alias '.4'="cd ../../../.."
-
 alias n="nvim"
-alias t='talosctl'
-alias k='kubectl'
 alias la="ls -aho --color=auto"
-alias 'which-key'="bindkey -M emacs | bat"
+# alias ls="ls -aho --color=auto"
+# alias cat="bat"
 
-# =================================
-# SSH/SSHFS/SFTP
-# =================================
+alias scripts="cd ~/Dotfiles/scripts/ && n ."
 
-alias mntpxj="sshfs root@192.168.1.22:/mnt/pve/local-hdd/data/jellyfin"
-alias mntpxr="sshfs root@192.168.1.22:/mnt/pve/local-hdd/data/restic"
+alias mountjellyfin="sshfs root@192.168.1.22:/mnt/pve/local-hdd/data/jellyfin/ ~/Remote/"
+alias mnthome="sshfs user@192.168.1.71:/home/user/ ~/Remote2/ -p 2244"
+alias mntdev="sshfs user@192.168.1.45:/home/user/ ~/Remote/ -p 2244"
+alias sshtrixie="ssh user@192.168.1.71 -p 2244"
 
 # =================================
 # KITTY
@@ -34,44 +28,32 @@ alias ssh="kitten ssh"
 #alias tks="kitty --session ~/.config/kitty/sessions/tmux.kitty-session"
 
 # =================================
-# EDIT FILES
+# SHELL
 # =================================
 
 alias aliases="nvim ~/.aliases"
 
-alias zshrc="nvim ~/Dotfiles/home/.zshrc"
+alias zshrc="nvim ~/.zshrc"
 alias szshrc="source ~/.zshrc"
 
 alias bashrc="nvim ~/.bashrc"
 alias sbashrc="source ~/.bashrc"
 
-alias initnvim="nvim ~/Dotfiles/nvim/init.lua"
-
-alias scripts="cd ~/Dotfiles/scripts/ && n ."
-
 # =================================
 # SYSTEMCTL
 # =================================
 
-alias sctldr="sudo systemctl daemon-reload"
-alias sctle="sudo systemctl enable"
-alias sctlen="sudo systemctl enable --now"
-alias sctld="sudo systemctl disable"
-alias sctldn="sudo systemctl disable --now"
-alias sctlst="sudo systemctl start"
-alias sctlsp="sudo systemctl stop"
-alias sctlr="sudo systemctl restart"
-alias sctls="sudo systemctl status"
-
-alias jctlxeu="sudo journalctl -xeu"
-alias jctlfu="sudo journalctl -fu"
+alias ssctle="sudo systemctl enable"
+alias ssctlen="sudo systemctl enable --now"
+alias ssctld="sudo systemctl disable"
+alias ssctlr="sudo systemctl restart"
+alias ssctls="sudo systemctl status"
 
 # =================================
-# SYSTEMD-ANALYZE
+# NEOVIM
 # =================================
 
-alias 'sd-as'="sudo systemd-analyze security"
-alias 'sd-at'="sudo systemd-analyze time"
+alias initnvim="nvim ~/.config/nvim/init.lua"
 
 # =================================
 # DOCKER
@@ -139,12 +121,33 @@ alias sdcpull='sudo docker compose pull'
 alias sdcstart='sudo docker compose start'
 alias sdck='sudo docker compose kill'
 
+alias garage="docker exec -it garage /garage"
+
+# =================================
+# LAZYDOCKER
+# =================================
+
+alias lazydocker='sudo ~/.local/bin/lazydocker'
+
+# =================================
+
+# =================================
+# TALOS
+# =================================
+
+alias t='talosctl'
+
+# =================================
+# KUBERNETES
+# =================================
+
+alias k='kubectl'
+
 # =================================
 # ANSIBLE
 # =================================
 
 alias ap="ansible-playbook"
-alias ad="ansible-doc"
 
 # =================================
 # TERRAFORM
@@ -152,38 +155,11 @@ alias ad="ansible-doc"
 
 alias tfv="terraform validate"
 alias tfpo="terraform plan -out"
-alias tfpop="terraform plan -out plan"
+alias tfpp="terraform plan -out plan"
 alias tfa="terraform apply"
 alias tfap="terraform apply plan"
-alias tfpdodad="terraform plan -destroy -out=destroy.plan && terraform apply destroy.plan"
+alias tfd="terraform plan -destroy -out=destroy.plan && terraform apply destroy.plan"
 
 # =================================
-# RESTIC
+# EOF
 # =================================
-
-alias res="restic -r sftp:pxserver:/restic/workstation_repo --verbose"
-
-# =================================
-# Flatpak
-# =================================
-
-alias fpi="flatpak install"
-alias fpuisdd="flatpak uninstall --system --delete-data"
-alias fpui="flatpak uninstall"
-alias fpi="flatpak info"
-alias fpud="flatpak update"
-alias fps="flatpak search"
-
-# =================================
-# Memes
-# =================================
-
-alias yoink="sudo dnf install"
-alias yeet="sudo dnf remove"
-alias sniff="sudo dnf search"
-alias lore="sudo dnf info"
-alias glowup="sudo dnf update"
-alias ascend="sudo dnf upgrade"
-
-alias rip="sudo rm -rf"
-alias please="sudo !!"
