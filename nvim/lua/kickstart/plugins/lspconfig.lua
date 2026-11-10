@@ -141,8 +141,10 @@ return {
       bashls = {},
       docker_language_server = {},
       -- gopls = {},
-      yamlls = {},
+      -- yamlls = {},
+      jinja_lsp = {},
       texlab = {},
+      clangd = {},
 
       -- Special Lua Config, as recommended by neovim help docs
       lua_ls = {

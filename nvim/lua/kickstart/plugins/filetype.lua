@@ -29,6 +29,9 @@ return {
       -- ['.*/terraform/*.tf'] = 'terraform',
     },
     extension = {
+      j2 = 'jinja',
+      service = 'systemd',
+      timer = 'systemd',
       tf = 'terraform',
     },
   },

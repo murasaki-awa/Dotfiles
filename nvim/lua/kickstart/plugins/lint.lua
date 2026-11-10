@@ -10,6 +10,9 @@ return {
       -- markdown = { 'vale' },
       terraform = { 'tflint' },
       ['yaml.ansible'] = { 'ansible_lint' },
+      yaml = { 'yamllint' },
+      j2 = { 'djlint' },
+      cpp = { 'clangtidy' },
     }
 
     -- To allow other plugins to add linters to require('lint').linters_by_ft,
