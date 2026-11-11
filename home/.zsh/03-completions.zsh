@@ -15,8 +15,6 @@ autoload -U +X bashcompinit && bashcompinit
 # ====================
 # Docker
 # ====================
-zmodload zsh/zprof
-
 if command -v docker > /dev/null 2>&1; then
   source <(docker completion zsh)
 fi
@@ -56,5 +54,3 @@ fi
 if command -v vault > /dev/null 2>&1; then
   complete -o nospace -C /usr/bin/vault vault
 fi
-
-zprof
