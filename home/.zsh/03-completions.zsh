@@ -15,8 +15,9 @@ autoload -U +X bashcompinit && bashcompinit
 # ====================
 # Docker
 # ====================
+zmodload zsh/zprof
 
-if docker version > /dev/null 2>&1; then
+if command -v docker > /dev/null 2>&1; then
   source <(docker completion zsh)
 fi
 
@@ -24,7 +25,7 @@ fi
 # Talos control
 # ====================
 
-if talosctl version > /dev/null 2>&1; then
+if command -v talosctl > /dev/null 2>&1; then
   source <(talosctl completion zsh)
 fi
 
@@ -32,7 +33,7 @@ fi
 # Kube Control
 # ====================
 
-if kubectl version > /dev/null 2>&1; then
+if command -v kubectl > /dev/null 2>&1; then
   source <(kubectl completion zsh)
 fi
 
@@ -40,18 +41,20 @@ fi
 # Flux
 # ====================
 
-if flux version > /dev/null 2>&1; then
-  command -v flux >/dev/null && . <(flux completion zsh)
+if command -v flux > /dev/null 2>&1; then
+  source <(flux completion zsh)
 fi
 
 # ====================
 # Hashicorp Tools
 # ====================
 
-if terraform version > /dev/null 2>&1; then
+if command -v terraform > /dev/null 2>&1; then
   complete -o nospace -C /usr/bin/terraform terraform
 fi
 
-if vault version > /dev/null 2>&1; then
+if command -v vault > /dev/null 2>&1; then
   complete -o nospace -C /usr/bin/vault vault
 fi
+
+zprof
