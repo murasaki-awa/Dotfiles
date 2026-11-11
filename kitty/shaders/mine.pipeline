@@ -1,0 +1,12 @@
+#startgroup
+#	animation_start tab-change
+#	animation_stop 500
+#	animation_curve ease
+#	animation_reverse no
+#	shaders tab-change
+#endgroup
+
+startgroup
+	shaders cursor-trail-motion-blur
+endgroup
+
