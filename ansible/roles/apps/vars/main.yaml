@@ -9,6 +9,7 @@ apps_dnf:
     - virt-manager # gui for VM
     - yq # yaml query tool
   utility:
+    - ripgrep # grep but significantly faster
     - tldr # `man` alternative that gives a tldr for a tool
     - sshfs # mounting files via ssh
     - restic # backup tool
