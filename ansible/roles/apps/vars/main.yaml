@@ -13,6 +13,8 @@ apps_dnf:
     - tldr # `man` alternative that gives a tldr for a tool
     - sshfs # mounting files via ssh
     - restic # backup tool
+    - lazygit # git TUI
+    - glow # markdown previewer
   cli:
     - zsh
     - zsh-autosuggestions
