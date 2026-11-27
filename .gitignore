@@ -14,10 +14,17 @@ Sessionx.vim
 # Temporary
 .netrwhist
 *~
+.ansible/
+.luarc.json
+
 # Auto-generated tag files
 tags
+
 # Persistent undo
 [._]*.un~
 
 # Logs
 *.log
+
+# Lua Style Guideline
+!config/nvim/.stylua.toml
