@@ -7,9 +7,13 @@ alias '.2'="cd ../.."
 alias '.3'="cd ../../.."
 alias '.4'="cd ../../../.."
 
+alias j="just"
+alias k='kubectl'
 alias n="nvim"
 alias t='talosctl'
-alias k='kubectl'
+
+alias grep="rg"
+
 alias la="ls -aho --color=auto"
 alias 'which-key'="bindkey -M emacs | bat"
 
@@ -17,6 +21,7 @@ alias 'which-key'="bindkey -M emacs | bat"
 # SSH/SSHFS/SFTP
 # =================================
 
+alias mntpxd="sshfs root@192.168.1.22:/mnt/pve/local-hdd/data"
 alias mntpxj="sshfs root@192.168.1.22:/mnt/pve/local-hdd/data/jellyfin"
 alias mntpxr="sshfs root@192.168.1.22:/mnt/pve/local-hdd/data/restic"
 
