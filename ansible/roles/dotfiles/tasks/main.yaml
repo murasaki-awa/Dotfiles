@@ -11,6 +11,12 @@
     dest: "{{ dotfiles_kitty_link_path }}"
     state: link
 
+- name: Create symlink for Glow's dotfiles
+  ansible.builtin.file:
+    src: "{{ dotfiles_glow_path }}"
+    dest: "{{ dotfiles_glow_link_path }}"
+    state: link
+
 - name: Create symlink for Git
   ansible.builtin.file:
     src: "{{ dotfiles_git_path }}"
@@ -23,9 +29,9 @@
     dest: "{{ dotfiles_zsh_link_path }}"
     state: link
 
-- name: Create symlink for aliases
+- name: Create symlink for Dircolors
   ansible.builtin.file:
-    src: "{{ dotfiles_aliases_path }}"
-    dest: "{{ dotfiles_aliases_link_path }}"
+    src: "{{ dotfiles_dircolors_path }}"
+    dest: "{{ dotfiles_dircolors_link_path }}"
     state: link
 ...

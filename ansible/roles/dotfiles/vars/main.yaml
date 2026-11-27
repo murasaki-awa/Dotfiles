@@ -1,8 +1,11 @@
-dotfiles_kitty_path: "{{ ansible_facts['user_dir'] }}/Dotfiles/kitty"
+dotfiles_kitty_path: "{{ ansible_facts['user_dir'] }}/Dotfiles/config/kitty"
 dotfiles_kitty_link_path: "{{ ansible_facts['user_dir'] }}/.config/kitty"
 
-dotfiles_nvim_path: "{{ ansible_facts['user_dir'] }}/Dotfiles/nvim"
+dotfiles_nvim_path: "{{ ansible_facts['user_dir'] }}/Dotfiles/config/nvim"
 dotfiles_nvim_link_path: "{{ ansible_facts['user_dir'] }}/.config/nvim"
+
+dotfiles_glow_path: "{{ ansible_facts['user_dir'] }}/Dotfiles/config/glow"
+dotfiles_glow_link_path: "{{ ansible_facts['user_dir'] }}/.config/glow"
 
 dotfiles_git_path: "{{ ansible_facts['user_dir'] }}/Dotfiles/home/.gitconfig"
 dotfiles_git_link_path: "{{ ansible_facts['user_dir'] }}/.gitconfig"
@@ -10,5 +13,5 @@ dotfiles_git_link_path: "{{ ansible_facts['user_dir'] }}/.gitconfig"
 dotfiles_zsh_path: "{{ ansible_facts['user_dir'] }}/Dotfiles/home/.zshrc"
 dotfiles_zsh_link_path: "{{ ansible_facts['user_dir'] }}/.zshrc"
 
-dotfiles_aliases_path: "{{ ansible_facts['user_dir'] }}/Dotfiles/home/.aliases"
-dotfiles_aliases_link_path: "{{ ansible_facts['user_dir'] }}/.aliases"
+dotfiles_dircolors_path: "{{ ansible_facts['user_dir'] }}/Dotfiles/home/.dircolors"
+dotfiles_dircolors_link_path: "{{ ansible_facts['user_dir'] }}/.dircolors"
