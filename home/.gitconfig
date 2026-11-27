@@ -1,5 +1,8 @@
 [user]
-	email = murasaki.awa@proton.me
-	name = murasaki_awa
+    email = murasaki.awa@proton.me
+    name = murasaki_awa
 [init]
-	defaultBranch = main
+    defaultBranch = main
+[alias]
+    s = status
+    ssb = status --short --branch
