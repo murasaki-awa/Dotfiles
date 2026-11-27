@@ -8,7 +8,7 @@ setopt prompt_subst #allow for variable substitution in the prompt
 # provide version control information
 # ====================
 autoload -Uz vcs_info
-precmd () { vcs_info } #run on each new prompt
+precmd() { vcs_info; } #run on each new prompt
 zstyle ':vcs_info:*' formats '%s(%F{red}%b %f)'
 
 # ====================

@@ -2,7 +2,7 @@
 # OS
 # ====================
 
-if command -v nvim &> /dev/null; then
+if command -v nvim &>/dev/null; then
     export EDITOR="nvim"
     export VISUAL="nvim"
     export SUDO_EDITOR="nvim"
