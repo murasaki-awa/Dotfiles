@@ -1,10 +1,16 @@
 ---
-- name: Install Apps via DNF
+- name: Install Tools for Graphics Programming
   when: ansible_facts['distribution'] == "Fedora"
   become: true
   ansible.builtin.dnf:
     name:
       - clang
+      - gdb
       - cmake
+      - renderdoc
+      - glfw-devel
+      - mesa-libGL-devel
+      - glm-devel
+      - stb_image-devel
     state: present
 ...
