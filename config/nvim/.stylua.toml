@@ -1,0 +1,25 @@
+# =====================
+# Syntax Options:
+# =====================
+# All – General-purpose Lua formatting; works across Lua versions.
+# Lua51 – Lua 5.1 projects.
+# Lua52 – Lua 5.2 projects.
+# Lua53 – Lua 5.3 projects.
+# Lua54 – Lua 5.4 projects.
+# LuaJIT – LuaJIT projects (common in game scripting).
+# Luau – Roblox scripting.
+# CfxLua – FiveM / Cfx.re scripting.
+# =====================
+
+syntax = "All"
+call_parentheses = "Always"
+collapse_simple_statement = "Always"
+column_width = 80
+indent_type = "Spaces"
+indent_width = 2
+line_endings = "Unix"
+quote_style = "ForceDouble"
+
+# =====================
+# Reference: https://github.com/JohnnyMorganz/StyLua#configuring-runtime-syntax-selection
+# =====================
