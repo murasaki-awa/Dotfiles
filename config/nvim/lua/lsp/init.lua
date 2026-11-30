@@ -143,6 +143,7 @@ vim.list_extend(ensure_installed, {
   -- formatters
   "clang-format",
   "gersemi",
+  "latexindent",
   "prettier",
   "shfmt",
   "terraform",
