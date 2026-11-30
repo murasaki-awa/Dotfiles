@@ -70,5 +70,5 @@ function mkcd() {
 # =================================
 
 function timestamp() {
-  curl https://utctime.app/api/now | cut -d '"' -f 4
+  curl https://utctime.app/api/now | yq .utc_iso
 }
