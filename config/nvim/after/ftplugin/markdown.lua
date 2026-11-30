@@ -10,7 +10,7 @@ vim.cmd.packadd("beside.nvim")
 
 require("beside").setup({
   -- Preview width: fraction of the screen, or a column count when 2 or more
-  width = 0.48,
+  width = 0.50,
 
   -- Milliseconds after the last change before re-rendering
   delay = 100,
@@ -27,7 +27,7 @@ require("beside").setup({
   renderers = require("beside.renderers"),
 })
 
-vim.b.beside_config = { prefer = { rst = { "glow" } }, width = 0.48 }
+vim.b.beside_config = { prefer = { rst = { "glow" } }, width = 0.50 }
 
 -- ┌───────────────────────────────────────────┐
 -- │ KEYMAPPINGS                               │
