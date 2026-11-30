@@ -64,3 +64,11 @@ function mkcd() {
     mkdir $1 && cd $1
   fi
 }
+
+# =================================
+# Get Current Date in ISO 8601
+# =================================
+
+function timestamp() {
+  curl https://utctime.app/api/now | cut -d '"' -f 4
+}
