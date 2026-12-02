@@ -24,3 +24,6 @@ vim.pack.add({ "https://github.com/lervag/vimtex" })
 -- :help vimtex-compiler
 vim.g.vimtex_compiler_method = "latexmk"
 vim.g.vimtex_view_method = "zathura"
+vim.g.vimtex_quickfix_ignore_filters = {
+  [[You have requested release]],
+}
