@@ -23,7 +23,7 @@ require("conform").setup({
       zsh = true,
     }
     if enabled_filetypes[vim.bo[bufnr].filetype] then
-      return { timeout_ms = 500 }
+      return { timeout_ms = 2500 }
     else
       return nil
     end
