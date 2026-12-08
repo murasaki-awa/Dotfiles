@@ -1,39 +1,21 @@
 -- ┌───────────────────────────────────────────┐
--- │ LOAD PACK - beside.nvim                   │
+-- │ CONFIGURE - markview.nvim                 │
 -- └───────────────────────────────────────────┘
 
-vim.cmd.packadd("beside.nvim")
-
--- ┌───────────────────────────────────────────┐
--- │ CONFIGURE - beside.nvim                   │
--- └───────────────────────────────────────────┘
-
-require("beside").setup({
-  -- Preview width: fraction of the screen, or a column count when 2 or more
-  width = 0.50,
-
-  -- Milliseconds after the last change before re-rendering
-  delay = 100,
-
-  -- Renderers to try first, per filetype. Any other renderer declaring the
-  -- filetype follows, by name; the first one installed renders.
-  prefer = {
-    markdown = { "glow", "pandoc" },
-    rmd = { "glow", "pandoc" },
-    quarto = { "glow", "pandoc" },
-  },
-
-  -- Renderers by name; the builtins are leaf, glow, pandoc and carve
-  renderers = require("beside.renderers"),
+require("markview").setup({
+  preview = { enable = false },
 })
 
-vim.b.beside_config = { prefer = { rst = { "glow" } }, width = 0.50 }
+if not vim.g.have_nerd_font then
+  local presets = require("markview.presets")
+  require("markview").setup(presets.no_nerd_fonts)
+end
 
 -- ┌───────────────────────────────────────────┐
 -- │ KEYMAPPINGS                               │
 -- └───────────────────────────────────────────┘
 
-vim.keymap.set("n", "<leader>b", "<cmd>Beside<CR>", {
+vim.keymap.set("n", "<leader>b", "<cmd>Markview splitToggle<CR>", {
   buffer = true,
   desc = "Toggle Markdown preview",
 })

@@ -2,4 +2,4 @@
 -- │ BESIDE - MARKDOWN PREVIEWER               │
 -- └───────────────────────────────────────────┘
 
-vim.pack.add({ GH("mariocesar/beside.nvim") }, { load = function() end })
+vim.pack.add({ GH("OXY2DEV/markview.nvim") })
