@@ -1,4 +1,23 @@
 -- ┌───────────────────────────────────────────┐
+-- │ LOAD & CONFIGURE - obsidian.nvim          │
+-- └───────────────────────────────────────────┘
+
+vim.cmd.packadd("obsidian.nvim")
+
+require("obsidian").setup({
+  legacy_commands = false,
+  workspaces = {
+    {
+      name = "personal",
+      path = "~/Documents/Obsidian",
+    },
+  },
+  picker = {
+    name = "telescope.nvim",
+  },
+})
+
+-- ┌───────────────────────────────────────────┐
 -- │ CONFIGURE - markview.nvim                 │
 -- └───────────────────────────────────────────┘
 
