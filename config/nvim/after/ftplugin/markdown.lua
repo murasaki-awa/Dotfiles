@@ -1,6 +1,16 @@
 -- ┌───────────────────────────────────────────┐
--- │ LOAD & CONFIGURE - obsidian.nvim          │
+-- │ OPTIONS                                   │
 -- └───────────────────────────────────────────┘
+
+vim.wo.conceallevel = 0
+
+-- ┌───────────────────────────────────────────┐
+-- │ LOAD & CONFIGURE                          │
+-- └───────────────────────────────────────────┘
+
+-- -----------------------
+-- obsidian.nvim
+-- -----------------------
 
 vim.cmd.packadd("obsidian.nvim")
 
@@ -18,23 +28,19 @@ require("obsidian").setup({
 })
 
 -- ┌───────────────────────────────────────────┐
--- │ CONFIGURE - markview.nvim                 │
--- └───────────────────────────────────────────┘
-
-require("markview").setup({
-  preview = { enable = false },
-})
-
-if not vim.g.have_nerd_font then
-  local presets = require("markview.presets")
-  require("markview").setup(presets.no_nerd_fonts)
-end
-
--- ┌───────────────────────────────────────────┐
 -- │ KEYMAPPINGS                               │
 -- └───────────────────────────────────────────┘
 
-vim.keymap.set("n", "<leader>b", "<cmd>Markview splitToggle<CR>", {
+-- -----------------------
+-- obsidian.nvim
+-- -----------------------
+
+vim.keymap.set("n", "<leader>o", "<cmd>Obsidian<CR>", {
   buffer = true,
-  desc = "Toggle Markdown preview",
+  desc = "[O]bsidian Options",
+})
+
+vim.keymap.set("n", "<leader>ols", "<cmd>Obsidian links<CR>", {
+  buffer = true,
+  desc = "List of all links in current note",
 })
