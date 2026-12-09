@@ -1,0 +1,21 @@
+" -------------------
+" General Settings
+" -------------------
+
+set configversion 2.0
+set update.lastchecktime 1796803119543
+
+" -------------------
+" Search URLs
+" -------------------
+
+" Allows searchurl to be listed in o,t,etc.
+set searchurlopen true
+
+" Search URL List
+set searchurls.yt https://www.youtube.com/results?search_query=%s
+set searchurls.gh https://github.com/search?q=%s
+set searchurls.sp https://www.startpage.com/sp/search?query=%s
+set searchurls.amz https://www.amazon.com/s?k=%s
+set searchurls.amzjp https://www.amazon.co.jp/s?k=%s
+set searchurls.amzau https://www.amazon.com.au/s?k=%s
