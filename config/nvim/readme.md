@@ -17,3 +17,14 @@ Make sure to add language related stuff in:
 3. `lint.lua`: for linter configuration.
 4. `conform.lua`: for formatter configuration to be used for certain filetypes.
 5. `treesitter.lua`: for syntax highlighting, code navigation, etc.
+
+## Debugging Tips
+
+To check who is setting a value for `vim.option.x` use each of the
+following line in order:
+
+```vim
+:set filetype?
+:setlocal conceallevel?
+:verbose setlocal conceallevel?
+```
