@@ -4,8 +4,8 @@
 
 require("lsp")
 
-require("plugins.autocompletion")
 require("plugins.autopairs")
+require("plugins.completion")
 require("plugins.conform")
 require("plugins.gitsigns")
 require("plugins.gruvbox")

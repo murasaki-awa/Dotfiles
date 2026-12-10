@@ -7,15 +7,12 @@ vim.pack.add({
   { src = GH("L3MON4D3/LuaSnip"), version = vim.version.range("2.*") },
 })
 
--- Load Module
+-- Configure Module
 require("luasnip").setup({})
 
 -- ┌───────────────────────────────────────────┐
 -- │ BLINK.CMP                                 │
 -- └───────────────────────────────────────────┘
-
--- Dependency Modules
-vim.pack.add({ GH("Kaiser-Yang/blink-cmp-dictionary") })
 
 -- Install Module
 vim.pack.add({
@@ -55,21 +52,6 @@ require("blink.cmp").setup({
   -- elsewhere in your config, without redefining it, due to `opts_extend`
   sources = {
     default = { "lsp", "path", "snippets", "buffer" },
-    per_filetype = {
-      markdown = { "lsp", "dictionary" },
-    },
-    providers = {
-      dictionary = {
-        module = "blink-cmp-dictionary",
-        name = "Dict",
-        min_keyword_length = 1,
-        opts = {
-          -- Optional: explicitly force fallback mode
-          -- (By default, fallback is used when fzf is not found)
-          force_fallback = true,
-        },
-      },
-    },
   },
 
   snippets = { preset = "luasnip" },
