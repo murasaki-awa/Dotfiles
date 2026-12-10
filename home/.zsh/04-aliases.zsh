@@ -42,7 +42,7 @@ alias ssh="kitten ssh"
 # EDIT FILES
 # =================================
 
-alias aliases="nvim ~/.aliases"
+alias aliases="nvim ~/Dotfiles/home/.zsh/04-aliases.zsh"
 
 alias zshrc="nvim ~/Dotfiles/home/.zshrc"
 alias szshrc="source ~/.zshrc"
