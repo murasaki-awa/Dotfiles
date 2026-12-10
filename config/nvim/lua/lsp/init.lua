@@ -98,12 +98,12 @@ vim.api.nvim_create_autocmd("LspAttach", {
 ---@type table<string, vim.lsp.Config>
 local servers = {
   ansiblels = {},
-  bashls = {},
+  bashls = require("lsp.bashls"),
   clangd = require("lsp.clangd"),
   docker_language_server = {},
   jinja_lsp = {},
   just = {},
-  lua_ls = require("lsp.lua_ls"),
+  lua_ls = require("lsp.luals"),
   neocmake = {},
   stylua = {}, -- Used to format Lua code (both formatter and lsp)
   terraformls = {},

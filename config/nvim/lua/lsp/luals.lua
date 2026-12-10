@@ -17,6 +17,7 @@ return {
       if is_nvim_cfg_path then
         -- Plugins whose types/docs LuaLS should know about
         local plugin_spec_names = {
+          "LuaSnip",
           "mini.icons",
           "nvim-dap",
           "indent-blankline.nvim",
