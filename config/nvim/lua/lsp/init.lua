@@ -104,6 +104,7 @@ local servers = {
   jinja_lsp = {},
   just = {},
   lua_ls = require("lsp.luals"),
+  marksman = require("lsp.marksman"),
   neocmake = {},
   stylua = {}, -- Used to format Lua code (both formatter and lsp)
   terraformls = {},
