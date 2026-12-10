@@ -14,3 +14,7 @@ Reference [used](https://stackoverflow.com/a/50789179).
 ## `~/.gitconfig`
 
 For git related stuff.
+
+## `~/.markdownlintrc`
+
+For `markdownlint` linter installed via Mason on Neovim.
