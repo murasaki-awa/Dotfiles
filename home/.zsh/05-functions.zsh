@@ -72,3 +72,11 @@ function mkcd() {
 function timestamp() {
   curl https://utctime.app/api/now | yq .utc_iso
 }
+
+# =================================
+# Cheatsheets from cheat.sh
+# =================================
+
+function cheat() {
+  curl cheat.sh/$1
+}
