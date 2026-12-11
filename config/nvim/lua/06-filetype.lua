@@ -22,6 +22,8 @@ vim.filetype.add({
     [".*/roles/.*/defaults/.*%yaml"] = "yaml.ansible",
     [".*/roles/.*/vars/.*%yml"] = "yaml.ansible",
     [".*/roles/.*/vars/.*%yaml"] = "yaml.ansible",
+
+    [".*kitty.*"] = "kitty",
   },
   extension = {
     j2 = "jinja",
