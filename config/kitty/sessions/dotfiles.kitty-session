@@ -1,0 +1,7 @@
+enabled_layouts tall,stack
+
+layout stack
+
+cd ${HOME}/Dotfiles
+
+launch --title "  Dotfiles" --type=tab nvim -c "Telescope find_files" readme.md

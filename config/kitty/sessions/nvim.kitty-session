@@ -1,0 +1,7 @@
+enabled_layouts tall,stack
+
+layout tall
+
+cd ${HOME}/.config/nvim/
+
+launch --title "  Nvim Config" --type=tab nvim -c "Telescope find_files" init.lua

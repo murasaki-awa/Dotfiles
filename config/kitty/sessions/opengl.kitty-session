@@ -1,0 +1,9 @@
+enabled_layouts tall,stack
+
+layout tall
+
+cd ${HOME}/Projects/opengl
+
+launch --title "  OpenGL" --type=tab nvim src/zero.cpp
+
+launch --title "  Shell"

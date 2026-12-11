@@ -1,0 +1,7 @@
+enabled_layouts tall,stack
+
+layout tall
+
+cd ${HOME}/.config/kitty/
+
+launch --title "󰄛  Kitty Config" --type=tab nvim -c "Telescope find_files" kitty.conf

@@ -1,0 +1,9 @@
+enabled_layouts tall,stack
+
+layout stack
+
+cd ${HOME}/Homelab/InfraForge/
+
+launch --title "󰢛  InfraForge" --type=tab nvim -c "Telescope find_files" readme.md
+
+launch --title "  Shell"

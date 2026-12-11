@@ -1,0 +1,9 @@
+enabled_layouts tall,stack
+
+layout stack
+
+cd ${HOME}/Homelab/Sanctum/
+
+launch --title "  Sanctum" --type=tab nvim -c "Telescope find_files" .
+
+launch --title "  Shell"
