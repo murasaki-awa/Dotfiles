@@ -2,6 +2,10 @@
 -- │ TELESCOPE - SEARCH EVERYTHING             │
 -- └───────────────────────────────────────────┘
 
+-- ------------------
+-- INSTALLATION
+-- ------------------
+
 ---@type (string | vim.pack.Spec)[]
 local telescope_plugins = {
   GH("nvim-lua/plenary.nvim"),
@@ -17,6 +21,10 @@ end
 
 -- NOTE: You can install multiple plugins at once
 vim.pack.add(telescope_plugins)
+
+-- ------------------
+-- CONFIGURATION
+-- ------------------
 
 -- See `:help telescope` and `:help telescope.setup()`
 require("telescope").setup({
@@ -38,6 +46,9 @@ require("telescope").setup({
 pcall(require("telescope").load_extension, "fzf")
 pcall(require("telescope").load_extension, "ui-select")
 
+-- ------------------
+-- KEYMAPS & AUTOCMDS
+-- ------------------
 -- See `:help telescope.builtin`
 local builtin = require("telescope.builtin")
 vim.keymap.set(
