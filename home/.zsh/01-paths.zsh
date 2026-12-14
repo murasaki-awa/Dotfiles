@@ -9,6 +9,7 @@
 path+=(
   $HOME/Playground/binaries
   $HOME/.local/bin
+  /opt/nvim-linux-x86_64/bin
 )
 
 export PATH
