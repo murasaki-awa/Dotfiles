@@ -11,6 +11,7 @@ alias j="just"
 alias k='kubectl'
 alias n="nvim"
 alias t='talosctl'
+alias lgit='lazygit'
 
 alias grep="rg"
 
