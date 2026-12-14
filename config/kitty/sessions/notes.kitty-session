@@ -1,0 +1,7 @@
+enabled_layouts tall,stack
+
+layout tall
+
+cd ${HOME}/Documents/Notes/
+
+launch --title "󱓧  Notes" --type=tab nvim -c "Telescope find_files" .
