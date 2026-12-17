@@ -2,6 +2,7 @@
 -- │ OPTIONS                                   │
 -- └───────────────────────────────────────────┘
 
+vim.wo.colorcolumn = "0"
 vim.wo.conceallevel = 0
 vim.wo.linebreak = true -- break using whole word and not between chars
 
