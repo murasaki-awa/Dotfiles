@@ -29,5 +29,6 @@ vim.filetype.add({
     j2 = "jinja",
     service = "systemd",
     timer = "systemd",
+    config = "conf",
   },
 })
