@@ -2,19 +2,27 @@
 # Quality of Life
 # =================================
 
+# core
 alias '..'="cd .."
 alias '.2'="cd ../.."
 alias '.3'="cd ../../.."
 alias '.4'="cd ../../../.."
 
+# cli tools
 alias j="just"
-alias k='kubectl'
 alias n="nvim"
 alias t='talosctl'
 alias lgit='lazygit'
 
+# kubernetes
+alias k='kubectl'
+alias kx='f() { [ "$1" ] && kubectl config use-context $1 || kubectl config current-context ; } ; f'
+alias kn='f() { [ "$1" ] && kubectl config set-context --current --namespace $1 || kubectl config view --minify | grep namespace | cut -d" " -f6 ; } ; f'
+
+# user utilities
 alias grep="rg"
 
+# system utilities
 alias la="ls -aho --color=auto"
 alias 'which-key'="bindkey -M emacs | bat"
 
