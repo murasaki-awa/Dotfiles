@@ -1,0 +1,4 @@
+set selection-clipboard "clipboard"
+set window-decoration false
+set default-fg #DDDDDD
+set default-bg #000000
