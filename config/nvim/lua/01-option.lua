@@ -93,3 +93,6 @@ vim.o.tabstop = 4
 
 -- Use spaces when <Tab> is inserted
 vim.o.expandtab = true
+
+-- Enable 24-bit RBG color in the TUI for nvim-colorizer
+vim.o.termguicolors = true
