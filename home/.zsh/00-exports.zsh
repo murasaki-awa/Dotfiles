@@ -19,3 +19,9 @@ export SOPS_AGE_KEY_FILE=$HOME/.sops/key.txt
 # ====================
 
 export AWS_CLI_AUTO_PROMPT="on-partial"
+
+# ====================
+# Vault
+# ====================
+
+export VAULT_ADDR="https://vault.cozy.lan"
